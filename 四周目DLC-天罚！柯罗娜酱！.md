@@ -116,7 +116,7 @@ twilightforest.jar
 Waystones_1.jar
 
 <br/><br/><br/>
-## 具体的mod调整
+## 具体的mod调整(Checklist)
 ### 服务器删除mod
 furniture.jar
 

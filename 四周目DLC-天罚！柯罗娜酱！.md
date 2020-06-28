@@ -1,15 +1,15 @@
-#玩具国Minecraft建设省 
-#玩具国生存
-#四周目
+# 玩具国Minecraft建设省 
+# 玩具国生存
+# 四周目
 
-DLC第一期 天罚！科罗娜酱！
+# DLC第一期 天罚！科罗娜酱！
 
-背景：
+## 背景
 
 暮色诸魔与天界诸神因为被拥有了极强科技的人类按在地上摩擦，愤怒的众生决定诅咒这群凡人，用众神的方式，让这群自以为是的凡人懂得什么叫做畏惧！
 
-=========================
-DLC特色：
+<br/><br/><br/>
+## DLC特色
 
 1. 保留四周目ic2和几个辅助mod，撤出暮色森林，糖果世界，天境等异世界核心mod，保留苦力怕爆炸保护，火焰不蔓延，死亡不掉落，保留四周目主世界全部地图；
 
@@ -46,8 +46,8 @@ DLC特色：
 
 为鼓励人类保护环境，风力发电能量调整至125%，核能发电能量调整至：175%，潮汐/水能发电能量调整为200%，其余能量发电调不变。 （才不是考虑到你们要刷经验！）
 
-=========================
-下次更新预计的内容：
+<br/><br/><br/>
+## 下次更新预计的内容：
 
 0. (等正式更新了我再复制吧，懒～～～～～～～)
 
@@ -97,6 +97,67 @@ AoA3.jar 主打的AOA
 
 7. 删除客户端中有关四周目的mod
 
+aether_legacy.jar
+
+BuildingGadgets.jar
+
+candyworld.jar
+
+Erebus.jar
+
+Hwyla.jar
+
+IronBackpacks.jar
+
+jei_1.jar
+
+twilightforest.jar
+
+Waystones_1.jar
+
+<br/><br/><br/>
+## 具体的mod调整
+### 服务器删除mod
+furniture.jar
+
+aether_legacy-1.12.2-v1.4.4.jar
+
+candyworld-1.1.5.jar
+
+Erebus-1.0.30.jar
+
+twilightforest-1.12.2-3.10.1013-universal.jar
+
+### 服务器保留mod
+BuildingGadgets-2.8.0.jar
+
+CustomSkinLoader_Forge-14.9.jar
+
+industrialcraft-2-2.8.220-ex112.jar
+
+IronBackpacks-1.12.2-3.0.8-12.jar
+
+jei_1.12.2-4.15.0.291.jar
+
+Waystones_1.12.2-4.1.0.jar
+
+### 服务器添加mod
+InfernalMobs.jar 精英怪mod
+
+MonsterSwarm.jar 僵尸拆方块/塔方块
+
+levelhearts.jar 等级血量
+
+zombieawareness.jar 僵尸意识
+
+AoA3.jar 主打的AOA
+
+### 四周目生存客户端mod（除去服务器保留mod和服务器添加mod之外）
+Hwyla.jar
+
+journeymap-1.12.2-5.5.6.jar
+
+### 创造服客户端删除mod
 aether_legacy.jar
 
 BuildingGadgets.jar

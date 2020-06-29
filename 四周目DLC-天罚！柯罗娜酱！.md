@@ -157,7 +157,9 @@ Hwyla.jar
 
 journeymap-1.12.2-5.5.6.jar
 
-### 创造服客户端删除mod
+CocoaInput-%5b1.9-1.12.2%5d-3.1.5
+
+### 创造服客户端删除mod（完成）
 aether_legacy.jar
 
 BuildingGadgets.jar
